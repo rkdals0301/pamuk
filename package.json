@@ -13,7 +13,8 @@
     "build-dev": "vite build --mode development",
     "build-prod": "vite build --mode production",
     "serve-dev": "vite --mode development",
-    "serve-prod": "vite --mode production"
+    "serve-prod": "vite --mode production",
+    "check": "npm run lint && npm run build"
   },
   "dependencies": {
     "@mdi/js": "^7.4.47",
